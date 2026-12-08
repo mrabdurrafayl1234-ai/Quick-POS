@@ -1,0 +1,6 @@
+{
+  "name": "QuickPOS",
+  "description": "Offline-first native Point of Sale, inventory, purchasing, customer, and P&L trading management app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
